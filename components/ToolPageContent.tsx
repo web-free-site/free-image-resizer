@@ -1,5 +1,6 @@
 import type { Locale } from "@/lib/i18n";
 import { homeSeo, pageSeo } from "@/lib/tools";
+import { guidePages } from "@/lib/guides";
 import { ImageWorkbench } from "./ImageWorkbench";
 import { AdSlot, SponsoredLink } from "./AdSlot";
 import type { ToolPage } from "@/lib/tools";
@@ -35,6 +36,24 @@ export function ToolPageContent({
               <p key={i}>{p}</p>
             ))}
           </section>
+          {!tool && locale === "en" && (
+            <section className="mt-10">
+              <h2 className="text-xl font-semibold text-slate-900">How-to guides</h2>
+              <p className="mt-2 text-slate-600">
+                Step-by-step instructions for social posts and application photos. All guides link back to this
+                resizer; files stay on your device.
+              </p>
+              <ul className="mt-4 list-disc space-y-2 pl-5 text-slate-700">
+                {guidePages.map((g) => (
+                  <li key={g.slug}>
+                    <a href={g.path} className="text-teal-700 underline hover:text-teal-900">
+                      {g.title}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          )}
           <section className="mt-10">
             <h2 className="text-xl font-semibold text-slate-900">FAQ</h2>
             <ul className="mt-4 space-y-4">
