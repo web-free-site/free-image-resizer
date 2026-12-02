@@ -247,20 +247,43 @@ export function homeSeo(locale: Locale) {
         "Tous les outils photo gratuits dont vous avez besoin : redimensionnement, compression, conversion HEIC, WebP, rognage et lot. Vos fichiers restent sur votre appareil.",
       ],
       faq: [
-        { q: "Qui crée ce site ?", a: "Free Image Resizer est maintenu par Gentil M. à Kigali." },
+        { q: "Mes images sont-elles envoyées ?", a: "Non, le traitement est local dans le navigateur." },
+        { q: "Est-ce gratuit ?", a: "Oui, sans inscription obligatoire." },
       ],
     };
   }
   return {
-    title: "Free Image Resizer — Resize, Compress & Convert Images Free",
+    title: "Free Image Resizer — Private Browser Photo Tools (Resize, Compress, Convert)",
     description:
-      "Free online image tools: resize, compress, crop, rotate, convert HEIC/WebP/PNG/JPG. No sign-up; images stay on your device.",
-    h1: "Free Image Resizer",
+      "Resize, compress, crop, and convert photos in your browser at free-image-resizer.web-free.site. WASM codecs run locally—no upload, no account, presets for Instagram and ID photos.",
+    h1: "Free Image Resizer — edit photos in your browser",
     body: [
-      "One privacy-first suite for everyday image work. Built on browser WASM codecs from Squoosh by Google Chrome Labs. No uploads, no account, fast downloads.",
+      "Free Image Resizer is a privacy-first workbench for everyday pictures: resize by pixels or percent, compress for email, crop to a new aspect ratio, rotate phone shots, and convert between HEIC, WebP, PNG, and JPEG. Every tool shares one upload area on this page, with dedicated URLs for each task when you want a focused workflow.",
+      "Processing uses WebAssembly image codecs that run entirely in your tab. Files are decoded and re-encoded on your device, so family photos, client assets, and ID scans are not sent to a remote server. There is no file quota beyond what your browser memory allows, and you can download results immediately without creating an account.",
+      "Use the width and height fields for exact dimensions, or pick presets such as a 1080×1080 Instagram square, a tall WhatsApp story frame, or a passport-style crop. Batch mode on the batch page applies the same settings to several images and packages them in one ZIP. If a form asks for a specific pixel size, open our step-by-step guides linked below before you export.",
+      "The site is part of the web-free.site collection of free in-browser utilities. It is maintained for speed and clarity on desktop and mobile, with optional French pages for the same tools. When you finish editing, try compress if the attachment is too large, or convert to WebP if you are publishing to a modern website.",
     ],
     faq: [
-      { q: "Who built Free Image Resizer?", a: "Gentil M. in Kigali, Rwanda—free tools for everyone." },
+      {
+        q: "Are my images uploaded to your servers?",
+        a: "No. Decoding, resizing, and encoding happen locally in your browser using WebAssembly.",
+      },
+      {
+        q: "Which file types can I open and save?",
+        a: "You can open JPEG, PNG, WebP, AVIF, and HEIC in most tools and export to JPEG, PNG, WebP, or AVIF depending on the page.",
+      },
+      {
+        q: "How is this different from a desktop app?",
+        a: "You get quick edits without installing software. For bulk professional work, a desktop editor may still be faster, but this site is ideal for one-off resizes and conversions.",
+      },
+      {
+        q: "Can I resize a photo for Instagram or a passport form?",
+        a: "Yes. Use presets on the resize tool or follow the how-to guides below for 1080×1080 posts, stories, and common ID dimensions.",
+      },
+      {
+        q: "Is Free Image Resizer free?",
+        a: "Yes. Core tools are free to use with no sign-up required.",
+      },
     ],
   };
 }
